@@ -29,8 +29,7 @@ It allows users to draw, customize, save, and download digital signatures direct
 🚀 How to Run
 
 Clone the repository:
-git clone https://github.com/deepakparagi/Canvas-Signature-Making-Website.git
-
+git clone 
 Navigate to the project folder:
 cd signify-studio
 
